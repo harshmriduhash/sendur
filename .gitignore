@@ -1,0 +1,10 @@
+*.properties
+node_modules/
+aws-config
+node
+.idea/
+.vscode/
+target/
+
+.DS_Store
+*.log
